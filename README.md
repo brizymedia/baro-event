@@ -1,6 +1,6 @@
 # 바로기획 홈페이지
 
-정적 사이트 — GitHub Pages 로 배포: https://brizymedia.github.io/baro-event/
+정적 사이트 — GitHub Pages 로 배포: https://www.xn--ok0bx6qu3cus0b.com/
 
 제작: 큰길브리지 (주식회사 브리지미디어)
 
@@ -30,4 +30,9 @@
 - 규칙은 `_blog/GUIDE.md`. 지역 자료 `_blog/regions.json`(make_pages.py AREAS 9곳 · 현장기록), 주제 `_blog/keywords.json`, 사진 `_blog/photos.json`(얼굴 큰 사진 7장 제외), 공식 출처 `_blog/sources.json`.
 - 쓰기 전 `node scripts/blog-plan.mjs`, 쓴 뒤 `node scripts/blog-check.mjs --new <파일>` 통과해야 올린다(가격 · 후기 · 인원 수 · 설립 연도 · 경력 연수 · 다른 회사 이름 · 지어낸 지역 이야기를 막는다).
 - `python tools/make_pages.py` 는 sitemap.xml 을 통째로 다시 쓰므로 돌린 뒤 `node scripts/build-blog.mjs` 를 다시 돌린다.
-- 블로그 글의 주소(canonical)는 www.바로기획.com 기준이다. 나머지 페이지 canonical · sitemap · robots.txt 는 아직 brizymedia.github.io/baro-event 주소다.
+- 블로그 글의 주소(canonical)는 www.바로기획.com 기준이다. 나머지 페이지 canonical · sitemap · robots.txt 는 아직 www.바로기획.com 주소다.
+
+## 도메인 · 개인정보처리방침 (2026-12-15)
+
+- 대표 주소는 `https://www.xn--ok0bx6qu3cus0b.com` (www.바로기획.com). canonical · og · sitemap · robots · llms.txt · 서류 화면 · `tools/make_pages.py`(BASE) · `tools/port_docs.py`(HOME, 화면 표시는 HOME_SHOW) 모두 이 주소다.
+- `privacy.html` 개인정보처리방침 — 본문은 `tools/privacy.py`, `python tools/make_pages.py` 가 만든다. 받는 칸 · 서버 · 보관 방식이 바뀌면 같이 고치고 시행일을 바꿀 것.
